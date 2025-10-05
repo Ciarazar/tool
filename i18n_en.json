@@ -1,0 +1,15 @@
+{
+  "app_title": "Flash Toolbox ULT",
+  "tabs": {
+    "settings": "Settings",
+    "scrcpy": "Screen Cast"
+  },
+  "toolbar": {
+    "apply": "Apply",
+    "pick": "Pick",
+    "rescan": "Rescan tools"
+  },
+  "adb": {
+    "multi_sideload": "Sideload multiple devices…"
+  }
+}

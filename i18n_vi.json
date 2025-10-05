@@ -1,0 +1,15 @@
+{
+  "app_title": "Flash Toolbox ULT",
+  "tabs": {
+    "settings": "Cài đặt",
+    "scrcpy": "Trình chiếu màn hình"
+  },
+  "toolbar": {
+    "apply": "Áp dụng",
+    "pick": "Chọn",
+    "rescan": "Quét lại công cụ"
+  },
+  "adb": {
+    "multi_sideload": "Sideload nhiều máy…"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "lang": "en",
+  "theme": "dark",
+  "density": "cozy",
+  "sdk_root": "",
+  "paths": {
+    "adb": "C:\\Program Files (x86)\\platform-tools\\adb.exe",
+    "fastboot": "C:\\Program Files (x86)\\platform-tools\\fastboot.exe",
+    "scrcpy": "D:\\FlashToolbox_ULT\\adb\\scrcpy.exe",
+    "mtk": null,
+    "edl": "D:\\FlashToolbox_ULT\\adb\\edl.exe",
+    "payload_go": null,
+    "payload_cons": "D:\\FlashToolbox_ULT\\.venv\\Scripts\\payload_dumper.exe",
+    "payload_py": ".\\payload_wrapper.py"
+  }
+}
